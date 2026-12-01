@@ -635,6 +635,8 @@ def main():
     print("Simulando Caso 3: meio domínio Five-Spot...")
     caso3 = simular_caso_3()
     plotar_caso_3(caso3)
+
+    plt.show()
     
     print("Concluído.")
 
